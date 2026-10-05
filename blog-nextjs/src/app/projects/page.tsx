@@ -19,12 +19,6 @@ const apps = [
     primaryUrl: 'https://apps.apple.com/app/game-aim-converter/id1618000036'
   },
   {
-    name: 'Declip',
-    slug: 'declip',
-    icon: '/assets/img/projects/declip.webp',
-    primaryUrl: 'https://apps.apple.com/app/json-jwt-dev-tools-declip/id6792782992'
-  },
-  {
     name: 'Bookaura',
     slug: 'bookaura',
     icon: '/assets/img/projects/bookaura.webp',
@@ -35,6 +29,12 @@ const apps = [
     slug: 'univerter',
     icon: '/assets/img/projects/univerter.webp',
     primaryUrl: 'https://apps.apple.com/app/unit-converter-mobile/id6738687525'
+  },
+  {
+    name: 'Declip',
+    slug: 'declip',
+    icon: '/assets/img/projects/declip.webp',
+    primaryUrl: 'https://apps.apple.com/app/json-jwt-dev-tools-declip/id6792782992'
   }
 ]
 

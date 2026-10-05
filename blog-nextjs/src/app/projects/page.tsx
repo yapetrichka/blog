@@ -3,7 +3,7 @@ import Image from 'next/image'
 
 export const metadata: Metadata = {
   title: 'Projects | Yaroslav Petrichka',
-  description: 'Explore apps and tools created by Yaroslav Petrichka including Game Aim Converter, CS2 Crosshairs, Univerter, Unity tools and more.',
+  description: 'Explore apps and tools created by Yaroslav Petrichka including Game Aim Converter, Declip, Univerter, Unity tools and more.',
   openGraph: {
     title: 'Projects | Yaroslav Petrichka',
     description: 'Explore apps and tools created by Yaroslav Petrichka',
@@ -19,10 +19,10 @@ const apps = [
     primaryUrl: 'https://apps.apple.com/app/game-aim-converter/id1618000036'
   },
   {
-    name: 'CS2 Crosshairs',
-    slug: 'cs2-crosshairs',
-    icon: '/assets/img/projects/cs2-crosshairs.webp',
-    primaryUrl: 'https://apps.apple.com/app/cs2-crosshairs-pro-aim-helper/id6740480835'
+    name: 'Declip',
+    slug: 'declip',
+    icon: '/assets/img/projects/declip.webp',
+    primaryUrl: 'https://apps.apple.com/app/json-jwt-dev-tools-declip/id6792782992'
   },
   {
     name: 'Bookaura',
@@ -43,8 +43,8 @@ const tools = [
     name: 'Easy Share',
     links: [
       {
-        platform: 'Unity Asset Store',
-        url: 'https://assetstore.unity.com/packages/slug/289206'
+        platform: 'GitHub',
+        url: 'https://github.com/yapetrichka/com.dreamcode.mobile.easy-share'
       }
     ]
   },
@@ -52,8 +52,8 @@ const tools = [
     name: 'Dynamic Icon',
     links: [
       {
-        platform: 'Unity Asset Store',
-        url: 'https://assetstore.unity.com/packages/slug/299370'
+        platform: 'GitHub',
+        url: 'https://github.com/yapetrichka/com.dreamcode.mobile.dynamic-icon'
       }
     ]
   },
@@ -61,8 +61,8 @@ const tools = [
     name: 'Smart Importer',
     links: [
       {
-        platform: 'Unity Asset Store',
-        url: 'https://assetstore.unity.com/packages/slug/254217'
+        platform: 'GitHub',
+        url: 'https://github.com/yapetrichka/com.dreamcode.editor.smart-importer'
       }
     ]
   },
@@ -70,8 +70,8 @@ const tools = [
     name: 'AutoKeystore',
     links: [
       {
-        platform: 'Unity Asset Store',
-        url: 'https://assetstore.unity.com/packages/slug/232044'
+        platform: 'GitHub',
+        url: 'https://github.com/yapetrichka/com.dreamcode.mobile.android-keystore'
       }
     ]
   },
@@ -169,7 +169,7 @@ export default function ProjectsPage() {
           </div>
           <div>
             <div className="font-mono text-2xl text-gray-900">{tools.length}</div>
-            <div className="meta-label mt-2">Unity tools</div>
+            <div className="meta-label mt-2">Tools</div>
           </div>
           <div>
             <div className="font-mono text-2xl text-gray-900">∞</div>

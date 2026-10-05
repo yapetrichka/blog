@@ -99,17 +99,16 @@ npm run lint     # Run ESLint
 
 ## 📊 Content Overview
 
-### Blog Posts (10 total)
+### Blog Posts (9 total)
 1. **GameSensitivity CloudStorage** - Flutter/Dart sensitivity calculator
 2. **InstaBreath** - Breathing exercise mobile app
-3. **CS2 Crosshairs** - Counter-Strike crosshair tool
-4. **Unit Converter** - Multi-purpose conversion utility
-5. **GameAim Converter** - Gaming sensitivity converter
-6. **Unity UPM Asset Store** - Package management guide
-7. **Unity Nullable Reference Types** - C# programming tutorial
-8. **Unity Package Publishing** - npm publishing guide
-9. **Unity Smart Importer** - Asset import automation
-10. **Unity Auto Keystore** - Android build automation
+3. **Unit Converter** - Multi-purpose conversion utility
+4. **GameAim Converter** - Gaming sensitivity converter
+5. **Unity UPM Asset Store** - Package management guide
+6. **Unity Nullable Reference Types** - C# programming tutorial
+7. **Unity Package Publishing** - npm publishing guide
+8. **Unity Smart Importer** - Asset import automation
+9. **Unity Auto Keystore** - Android build automation
 
 ### Categories
 - **Unity** - Game development tutorials and tools

@@ -41,24 +41,17 @@ export default function HomeClient({ recentPosts }: HomeClientProps) {
     return words + (text.split(' ').length > 15 ? '.' : '')
   }
 
-  const techStack = [
-    { name: 'Unity & C#', description: 'Game Development' },
-    { name: 'Flutter & Dart', description: 'Mobile Apps' },
-    { name: 'Kotlin & Swift', description: 'Native Plugins' },
-    { name: 'Firebase', description: 'Backend & LiveOps' },
-  ]
-
   return (
     <div ref={containerRef} className="mx-auto max-w-5xl px-6">
       {/* Hero Section */}
       <section className="pt-16 pb-12" data-animate>
         <h1 className="text-5xl md:text-6xl font-semibold tracking-tight text-gray-900 max-w-3xl">
-          Apps that do one thing well
+          I build apps and games.
         </h1>
 
         <p className="text-xl text-gray-500 max-w-2xl mt-6">
-          From a reading tracker to aim tools for gamers — I build my own
-          products and share what I learn along the way.
+          I’m an independent developer sharing the products I build and
+          the things I learn along the way.
         </p>
 
         <div className="mt-10 flex gap-6 items-center">
@@ -77,27 +70,10 @@ export default function HomeClient({ recentPosts }: HomeClientProps) {
         </div>
       </section>
 
-      {/* Tech Stack Section */}
-      <section className="py-12" data-animate>
-        <span className="meta-label">01 — Stack</span>
-
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-6 mt-6">
-          {techStack.map((tech, index) => (
-            <div key={tech.name} className="border-t border-border-primary pt-4">
-              <span className="font-mono text-xs text-gray-400">0{index + 1}</span>
-              <h3 className="text-base font-medium text-gray-900 mt-2">
-                {tech.name}
-              </h3>
-              <p className="text-sm text-gray-500">{tech.description}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* Recent Posts Section */}
       <section className="py-12 pb-16" data-animate>
         <div className="flex justify-between items-baseline">
-          <span className="meta-label">02 — Recent posts</span>
+          <span className="meta-label">01 — Recent posts</span>
           <Link
             href="/posts"
             className="text-sm font-medium text-accent-primary hover:text-accent-hover transition-colors duration-200"

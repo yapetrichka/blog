@@ -50,8 +50,8 @@ export default function HomeClient({ recentPosts }: HomeClientProps) {
         </h1>
 
         <p className="text-xl text-gray-500 max-w-2xl mt-6">
-          I’m an independent developer sharing the products I build and
-          the things I learn along the way.
+          A personal blog about independent development, creative decisions,
+          and lessons learned along the way.
         </p>
 
         <div className="mt-10 flex gap-6 items-center">

@@ -3,16 +3,17 @@ import siteConfig from '@/site.config'
 
 export const metadata: Metadata = {
   title: 'Support | Yaroslav Petrichka',
-  description: "Get support for Game Aim Converter, Declip, Bookaura, and Univerter. I'll prioritize urgent issues, but please be patient—I'm probably coding somewhere. Thank you!",
+  description: "Get support for Game Aim Converter, BOKOM, Declip, Bookaura, and Univerter. I'll prioritize urgent issues, but please be patient—I'm probably coding somewhere. Thank you!",
   openGraph: {
     title: 'Support | Yaroslav Petrichka',
-    description: "Get support for Game Aim Converter, Declip, Bookaura, and Univerter.",
+    description: "Get support for Game Aim Converter, BOKOM, Declip, Bookaura, and Univerter.",
     type: 'website'
   }
 }
 
 const supportLinks = [
   { id: 'game-aim-converter', name: 'Game Aim Converter' },
+  { id: 'bokom', name: 'BOKOM' },
   { id: 'declip', name: 'Declip' },
   { id: 'bookaura', name: 'Bookaura' },
   { id: 'univerter', name: 'Univerter' }

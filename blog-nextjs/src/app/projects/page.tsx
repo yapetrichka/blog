@@ -3,7 +3,7 @@ import Image from 'next/image'
 
 export const metadata: Metadata = {
   title: 'Projects | Yaroslav Petrichka',
-  description: 'Explore apps and tools created by Yaroslav Petrichka including Game Aim Converter, Declip, Univerter, Unity tools and more.',
+  description: 'Explore apps and tools created by Yaroslav Petrichka including Game Aim Converter, BOKOM, Declip, Univerter, Unity tools and more.',
   openGraph: {
     title: 'Projects | Yaroslav Petrichka',
     description: 'Explore apps and tools created by Yaroslav Petrichka',
@@ -17,6 +17,12 @@ const apps = [
     slug: 'game-aim-converter',
     icon: '/assets/img/projects/game-aim-converter.webp',
     primaryUrl: 'https://apps.apple.com/app/game-aim-converter/id1618000036'
+  },
+  {
+    name: 'BOKOM',
+    slug: 'bokom',
+    icon: '/assets/img/projects/bokom.webp',
+    primaryUrl: 'https://apps.apple.com/app/id6816740805'
   },
   {
     name: 'Bookaura',
